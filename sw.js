@@ -1,4 +1,4 @@
-const CACHE_NAME = 'manzoma-pro-v2010'; // التحديث الجديد 2010
+const CACHE_NAME = 'manzoma-pro-v2011'; // التحديث الجديد 2011
 
 // القائمة الأساسية للملفات
 const urlsToCache = [
@@ -12,6 +12,7 @@ const urlsToCache = [
   './5.html',
   './6.html',
   './7.html',
+  './8.html',
   './control.js'
 ];
 

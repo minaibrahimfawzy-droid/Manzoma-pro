@@ -138,6 +138,7 @@
         <a href="5.html" class="app-btn"><span class="icon">🌊</span><b>التدفق</b></a>
         <a href="6.html" class="app-btn"><span class="icon">🏗️</span><b>المهيئ والمواسير</b></a>
         <a href="7.html" class="app-btn"><span class="icon">📍</span><b>الأماكن</b></a>
+        <a href="8.html" class="app-btn"><span class="icon">📅</span><b>إجازات المجموعة الثالثة</b></a>
     </div>
 
     <div style="margin-top:40px; border-top:1px solid #1e293b; padding-top:30px; display:grid; gap:15px;">
@@ -342,7 +343,7 @@
     async function downloadUpdate(v) {
         const b = document.getElementById("updateBtn"); b.disabled = true; b.innerText = "جاري التحديث...";
         const c = await caches.open("manzoma-cache-v8");
-        const f = ["index.html", "Nabatshia.html", "2.html", "3.html", "4.html", "5.html", "6.html", "7.html", "sw.js", "control.js"];
+        const f = ["index.html", "Nabatshia.html", "2.html", "3.html", "4.html", "5.html", "6.html", "7.html", "8.html", "sw.js", "control.js"];
         try {
             for(let file of f) { 
                 let r = await fetch(file + "?nc=" + Date.now());
@@ -358,7 +359,7 @@
             showApp(); 
             checkUpdates();
             if ('serviceWorker' in navigator) {
-                navigator.serviceWorker.register('./sw.js?v=24');
+                navigator.serviceWorker.register('./sw.js?v=25');
             }
         }
     };
